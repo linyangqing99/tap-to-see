@@ -1,7 +1,0 @@
-# Vercel 部署配置
-{
-  "buildCommand": "npm run build",
-  "outputDirectory": ".next",
-  "framework": "nextjs",
-  "installCommand": "npm install"
-}
